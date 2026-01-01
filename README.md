@@ -99,20 +99,20 @@ The dataset contains different ingredients used in concrete preparation:
 ## 📁 Project Structure
 
 Concrete-ANN-Project/
-├── Data/
-│ └── concrete.csv
-├── Concrete.ANN.ipynb
-├── README.md
+├── Data/  
+│ └── concrete.csv   
+├── Concrete.ANN.ipynb   
+├── README.md   
 
 ---
 
 ## 👩‍💻 Author
 
 **Inderpreet Kaur**  
-Aspiring Data Scientist | Machine Learning Enthusiast  
+Aspiring Data Scientist | Machine Learning Enthusiast    
 
-📧 Email: *add-your-email-here*  
-🔗 LinkedIn: *add-your-linkedin-profile-link*  
+📧 Email:inderpreetkaur0649@gmail.com    
+🔗 LinkedIn:https://www.linkedin.com/in/inderpreet-kaur-613b1437b/     
 
 ---
 
